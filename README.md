@@ -1,83 +1,43 @@
 # 👋 Hi, I'm Bhuwani Bikram Nembang
 
-📍 Naxal, Kathmandu | 📞 +977 9824975836 | 📧 bhuwanibikramnembang@gmail.com  
-🎓 BSc (Hons) Computing @ Islington College (London Metropolitan University)  
-💡 Passionate about problem-solving, creativity, cross-platform coding, and team collaboration.  
-🔍 Seeking to leverage solid development skills in real-world tech solutions.
+### 💻 Roles & Expertise
+Frontend Developer | Web Designer | Graphic Designer | Webflow & WordPress Developer  
 
 ---
 
-## 🧠 About Me
+## 🌟 About Me
+I’m a passionate developer and designer who loves building visually appealing and user-friendly web applications. I specialize in creating responsive websites, interactive UI/UX designs, and engaging graphics. I enjoy turning ideas into functional, modern, and creative digital experiences.  
 
-An inquisitive and energetic computer specialist with a strong foundation in math, programming logic, and leadership. I enjoy building intuitive software applications and exploring new tech stacks. I'm always open to learning, innovating, and collaborating on projects that challenge and excite me.
-
----
-
-## 📚 Education
-
-**BSc (Hons) Computing**  
-_Islington College (London Metropolitan University)_  
-Kamal Marg, Kamalpokhari, Kathmandu  
-📅 March 2022 – Present
-
-**School Leaving Certificate (SLC)**  
-_Global Educational Academy, Damak, Jhapa_  
-Nepal Examinations Board (NEB)  
-📅 July 2019 – Sept 2021
-
-**Secondary Education Examination (SEE)**  
-_Golden Sunrise Secondary School, Gauradaha, Jhapa_  
-📅 April 2019
+I’m always exploring new tools, frameworks, and design trends to deliver high-quality solutions.  
 
 ---
 
-## 🧰 Skills
-
-### 💻 Technical Skills
-- **Languages:** Python, Java, HTML, CSS, JavaScript
-- **Frameworks:** ReactJS, NodeJS, .NET, BlueJ, Eclipse, Anaconda
-- **Tools & Software:** Visual Studio Code, Oracle, SQL, Virtual Machine, Canva, MS Office, Google Drive
-- **Databases:** SQL, Oracle
-- **OS:** Windows, Linux
-
-### 🧠 Soft Skills
-- Time Management
-- Communication
-- Interpersonal Skills
-- Problem Solving
+## 🛠 Technical Skills
+**Frontend & Web Development:** HTML, CSS, JavaScript, ReactJS, Webflow, WordPress  
+**Design & UI/UX:** Canva, Adobe Illustrator, Adobe Photoshop, Figma  
+**Tools & Software:** Visual Studio Code, Sublime Text, MS Office  
+**Databases & Others:** SQL, Oracle  
+**Operating Systems:** Windows, Linux  
 
 ---
 
 ## 🚀 Projects
-
-### 🎓 Academic Projects  
-📁 [Project Folder (Drive)](https://drive.google.com/drive/folders/1L2iaCdJHRzd1uH6ndY7kg7O2MTYoTMOl)
-
-- **Vehicle Renting System** – Java, BlueJ & Eclipse  
-- **Costume Rental Web App** – Python, Visual Studio, Anaconda  
-- **E-commerce Mobile Rental Website** – HTML, CSS, JavaScript (Sublime Text)
-
-### 🔧 Personal Skill Development Project  
-📁 [Voice Command Desktop Assistant](https://drive.google.com/drive/folders/1UvjqipQV2pdihNH5nRqVNOZrCaA-xfak)  
-- Built using Python  
-- A desktop voice assistant like Siri/Alexa  
-- IDE: Visual Studio Code
-
----
-
-## 📜 Certifications & Trainings
-
-### 🏆 Amazon Web Services (AWS)
-- [Cloud Foundations](https://drive.google.com/drive/folders/1l3_gvmtFxut4EowT0TgCc6kxALQH7r-v)
-- [Machine Learning Foundations](https://drive.google.com/drive/folders/1l3_gvmtFxut4EowT0TgCc6kxALQH7r-v)
+- **E-commerce Website** – Frontend design & development with HTML, CSS, JavaScript  
+- **Vehicle Renting System** – Web app UI built with ReactJS  
+- **Portfolio Websites** – Webflow & WordPress implementations  
+- **Voice Command Desktop Assistant** – GUI & interactive design with Python  
 
 ---
 
 ## 🔗 Links
-
-- 🔗 [LinkedIn Profile](https://www.linkedin.com/in/bhuwani-nembang-277873272/)
-- 🔗 [GitHub Repositories](https://github.com/bhuwani7777777?tab=repositories)
+- [LinkedIn](https://www.linkedin.com/in/bhuwani-nembang-277873272)  
+- [GitHub Repositories](https://github.com/bhuwani7777777)  
+- [Portfolio Website](https://lamahotel.my.canva.site/bhuwanibikramnembang)  
+- [Company Website](https://gaulealpha-tech.webflow.io/)  
 
 ---
 
-> “Code, Learn, Repeat.” 🚀  
+## 📞 Contact
+- Email: bhuwanibikramnembang@gmail.com  
+- Phone: +977 9824975836  
+
